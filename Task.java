@@ -25,3 +25,14 @@ public class Task {
 		 System.out.println(a);   // 25
 	 }
 	 }
+
+OutPut: 
+13
+2
+1
+5
+4
+5
+1
+51
+25
