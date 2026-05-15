@@ -1,38 +1,19 @@
-
 public class Task {
 
 	 public static void main(String args[])
 	 {
-		 int a = 4;
-		 System.out.println(a + 9);   // 13
-		 int i = 12 + a;   // i = 16
-		 System.out.println((a /= 2));   // a = 2
-		 a %= 4;   // a = 2
-		 a++;   // a = 3
-		 i++;   // i = 17
-		 System.out.println(i %= 2);   // 1
-		 i++;   // i = 2
-		 System.out.println(a + i);   // 5
-		 --a;   // a = 2
-		 System.out.println(a += i);  // 4 // a = 4
-		 a++;   // a = 5
-		 --i;   // i = 1
-		 System.out.println(a);   // 5
-		 a += 45;   // a = 50
-		 System.out.println(i);   // 1
-		 System.out.println(a + 1);   // 51
-		 a /= 2;   // a = 25
-		 System.out.println(a);   // 25
+		
+		 System.out.println(411 | 115);
+		 System.out.println(4 & 15 | 12);
+		 System.out.println(111 | 17);
+		 System.out.println(41 & 5);
+		 System.out.println(1 | 225 & 34 & 1);
 	 }
 	 }
 
-OutPut: 
-13
-2
+output:
+507
+12
+127
 1
-5
-4
-5
 1
-51
-25
